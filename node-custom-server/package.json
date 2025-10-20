@@ -3,13 +3,14 @@
   "type": "module",
   "scripts": {
     "build": "react-router build",
-    "dev": "cross-env NODE_ENV=development node server.js",
-    "start": "node server.js",
+    "dev": "cross-env NODE_ENV=development NODE_OPTIONS='--import ./instrument.server.mjs' node server.js",
+    "start": "NODE_OPTIONS='--import ./instrument.server.mjs' node server.js",
     "typecheck": "react-router typegen && tsc -b"
   },
   "dependencies": {
     "@react-router/express": "^7.9.2",
     "@react-router/node": "^7.9.2",
+    "@sentry/react-router": "^10.20.0",
     "compression": "^1.8.1",
     "express": "^5.1.0",
     "isbot": "^5.1.31",

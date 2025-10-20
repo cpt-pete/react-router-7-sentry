@@ -7,3 +7,4 @@
 .parcel-cache
 # Deno
 deno.lock
+.env
